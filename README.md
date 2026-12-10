@@ -6,7 +6,8 @@ To perform and verify DFT using FFT-ALGORITHM by SCILAB.
 PC installed with SCILAB
 ## PROGRAM 
 ### DFT FFT-ALGORITHM
-<br>
+<br> <img width="518" height="407" alt="image" src="https://github.com/user-attachments/assets/2d2fc21e-35d5-4815-823b-8677cd1f15d0" />
+
 <br>
 <br>
 <br>
